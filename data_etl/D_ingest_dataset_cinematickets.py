@@ -50,13 +50,13 @@ from pathlib import Path
 
 import duckdb
 
-from carrega_arquivos import carrega_arquivos, SEPARADOR, ENCODING
+from C_load_csv_cinematickets import carrega_arquivos, SEPARADOR, ENCODING
 
 # --- Parâmetros padrão ---
 
 PASTA_RAIZ = Path(__file__).resolve().parent.parent
 PASTA_DADOS = PASTA_RAIZ / "data"
-NOME_PARQUET = "bilheteria.parquet"
+NOME_PARQUET = "dataset_cinematickets.parquet"
 
 # --- Tipagem explícita das colunas ---
 
@@ -354,7 +354,7 @@ def cria_parquet(
     pasta_csv : Path | str | None
         Pasta com os CSVs. Se None, usa a pasta padrão do projeto.
     arquivo_parquet : Path | str | None
-        Caminho do Parquet de saída. Se None, usa data/bilheteria.parquet.
+        Caminho do Parquet de saída. Se None, usa data/dataset_cinematickets.parquet.
     separador : str
         Separador dos CSVs. Padrão: ";".
     encoding : str

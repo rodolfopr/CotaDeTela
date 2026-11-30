@@ -12,7 +12,7 @@ import duckdb
 # --- Parâmetros padrão ---
 
 PASTA_RAIZ = Path(__file__).resolve().parent.parent.parent
-ARQUIVO_PARQUET_PADRAO = PASTA_RAIZ / "data" / "bilheteria.parquet"
+ARQUIVO_PARQUET_PADRAO = PASTA_RAIZ / "data" / "dataset_cinematickets.parquet"
 
 def obter_filmes_nacionais(
     arquivo_parquet=None,
@@ -31,7 +31,7 @@ def obter_filmes_nacionais(
     ----------
     arquivo_parquet : Path | str | None
         Caminho do Parquet gerado por `cria_parquet()`.
-        Se None, usa `data/bilheteria.parquet` relativo à raiz do projeto.
+        Se None, usa `data/dataset_cinematickets.parquet` relativo à raiz do projeto.
     con : duckdb.DuckDBPyConnection | None
         Conexão DuckDB já aberta. Se fornecida, a função NÃO fecha a conexão
         ao final (o chamador é responsável por fechá-la). Se None, a função

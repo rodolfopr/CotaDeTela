@@ -11,7 +11,7 @@ import pandas as pd
 import tmdbsimple as tmdb
 
 # Importa a função do seu script existente
-from obter_filmes_nacionais import obter_filmes_nacionais
+from E_extract_cinematickets_brazilianmovies import obter_filmes_nacionais
 
 
 # --- Configuração da API TMDb ---
@@ -43,7 +43,7 @@ def _encontrar_pasta_similaridade(inicio: Path) -> Path:
 
 
 PASTA_SIMILARIDADE = _encontrar_pasta_similaridade(Path(__file__).resolve().parent)
-ARQUIVO_SAIDA = PASTA_SIMILARIDADE / "data" / "filmes_nacionais_enriquecidos.parquet"
+ARQUIVO_SAIDA = PASTA_SIMILARIDADE / "data" / "dataset_brazilianmovies.parquet"
 
 
 def buscar_id_tmdb(titulo_original: str, titulo_ptbr: str | None = None) -> int | None:

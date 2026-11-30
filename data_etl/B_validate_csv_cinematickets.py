@@ -3,7 +3,7 @@
 import os
 import csv
 
-from carrega_arquivos import carrega_arquivos
+from C_load_csv_cinematickets import carrega_arquivos
 
 arquivos = carrega_arquivos()
 print(f"\n{len(arquivos)} arquivos carregados.")
