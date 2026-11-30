@@ -3,11 +3,9 @@ SIMILARIDADE DO COSSENO DE SINOPSES DE FILMES BRASILEIROS EXIBIDOS ENTRE 2015 E 
 
 Aplicação prática da Similaridade do Cosseno para recomendação de filmes com base na similaridade de sinopse. A base de dados foi feita a partir de filmes brasileiros exibidos entre 2015 e 2025.
 
-Trabalho acadêmico junto à disciplina 'Álgebra Linear' do Curso de Ciência de Dados da FATEC Rubens Lara - Baixada Santista.
+Trabalho acadêmico junto à disciplina 'Álgebra Linear' do Curso de Ciência de Dados da FATEC Rubens Lara - Baixada Santista, ministrada pelo Professor Alexandre Garcia de Oliveira.
 
 Alunos: Rodolfo Peres Rodrigues e Leonardo dos Santos Fernandez
-
-Professor: Alexandre Garcia de Oliveira
 
 ESTRUTURA
 ------------------------------------------------------------
