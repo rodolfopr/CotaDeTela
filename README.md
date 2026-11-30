@@ -6,6 +6,7 @@ Aplicação prática da Similaridade do Cosseno para recomendação de filmes co
 Trabalho acadêmico junto à disciplina 'Álgebra Linear' do Curso de Ciência de Dados da FATEC Rubens Lara - Baixada Santista.
 
 Alunos: Rodolfo Peres Rodrigues e Leonardo dos Santos Fernandez
+
 Professor: Alexandre Garcia de Oliveira
 
 ESTRUTURA
