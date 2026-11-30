@@ -51,4 +51,4 @@ TMDb - The Movie Database:
 
 "Base de dados online, gratuita e colaborativa sobre o cinema mundial e a televisão, que reúne informações detalhadas sobre filmes, séries de televisão, produções para streaming, atores, diretores, roteiristas, equipe técnica e empresas do setor audiovisual." (Wikipedia)
 
-Desta base toda obtidas as Sinopses e Imagem de Capa dos Filmes
+A partir do TMDb foram obtidas as sinopses e imagens de capa dos filmes.
