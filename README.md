@@ -1,57 +1,53 @@
-EXIBIÇÃO DE FILMES E COTA DE TELA
+SIMILARIDADE DO COSSENO DE SINOPSES DE FILMES BRASILEIROS EXIBIDOS ENTRE 2015 E 2025
 ============================================================
 
-Pipeline que baixa os dados de bilheteria diária da ANCINE,
-consolida em Parquet e sobe um dashboard Streamlit.
+Aplicação prática da Similaridade do Cosseno para recomendação de filmes com base na similaridade de sinopse. A base de dados foi feita a partir de filmes brasileiros exibidos entre 2015 e 2025.
 
+Trabalho acadêmico junto à disciplina 'Álgebra Linear' do Curso de Ciência de Dados da FATEC Rubens Lara - Baixada Santista.
+
+Alunos: Rodolfo Peres Rodrigues e Leonardo dos Santos Fernandez
+Professor: Alexandre Garcia de Oliveira
 
 ESTRUTURA
 ------------------------------------------------------------
 
-    ├── main.py                       roda o pipeline e sobe o dashboard
-    ├── requirements.txt
-    ├── data/
-    │   └── bilheteria.parquet        gerado pelo pipeline
-    └── scripts/
-        ├── baixa_arquivos.py         baixa e extrai o ZIP
-        ├── carrega_arquivos.py       lista os CSVs
-        ├── verifica_arquivos.py      confere o schema
-        ├── criar_parquet.py          consolida em Parquet
-        └── dashboard_basico.py       dashboard Streamlit
+    ├── app.py                        roda o recomendador
+    ├── requirements.txt              bibliotecas necessárias
+    ├── README.md                     texto de instruções (este que lê)
+    ├── core/                         scripts para análise de similaridade
+    ├── data/                         datasets       
+    ├── data_etl/                     pipeline de produção dos datasets
+    ├── tests/                        testes para configuração da análise de similaridade
+    └── ui/                           scripts de interface do usuário
+      
 
-
-INSTALAÇÃO
+USO ON-LINE
 ------------------------------------------------------------
 
-    pip install -r requirements.txt
+Acesse:
 
-Requer Python 3.10+ e conexão com a internet.
+    https://similaridade-cosseno-cd2-leonardoerodolfo.streamlit.app
 
-
-USO
+USO LOCAL
 ------------------------------------------------------------
 
-Pipeline completo:
+Faça o download:
 
-    python main.py
+    python -m pip install -r requirements.txt
 
-Dashboard abre em http://localhost:8501
+    streamlit run app.py
 
-Etapas isoladas:
+Abre em http://localhost:8501
 
-    python scripts/baixa_arquivos.py
-    python scripts/carrega_arquivos.py
-    python scripts/verifica_arquivos.py
-    python scripts/criar_parquet.py
-    streamlit run scripts/dashboard_basico.py
-
-
-FONTE
+FONTES DOS DADOS
 ------------------------------------------------------------
 
 Dados abertos da ANCINE:
 
-    https://dados.ancine.gov.br/dados-abertos/bilheteria-diaria-obras-por-exibidoras-csv.zip
+https://dados.ancine.gov.br/dados-abertos/bilheteria-diaria-obras-por-exibidoras-csv.zip
 
-O ZIP traz um CSV por semana com público e sessões por obra,
-sala e exibidora.
+TMDb - The Movie Database:
+
+"Base de dados online, gratuita e colaborativa sobre o cinema mundial e a televisão, que reúne informações detalhadas sobre filmes, séries de televisão, produções para streaming, atores, diretores, roteiristas, equipe técnica e empresas do setor audiovisual." (Wikipedia)
+
+Desta base toda obtidas as Sinopses e Imagem de Capa dos Filmes
